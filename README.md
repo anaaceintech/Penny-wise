@@ -1,4 +1,4 @@
-PennyWise – Personal Expense Tracker
+◻️ PennyWise – Personal Expense Tracker
 
 PennyWise is a simple expense tracker that helps you record and manage your daily spending.
 
