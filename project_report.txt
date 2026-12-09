@@ -1,0 +1,129 @@
+PENNYWISE – PERSONAL EXPENSE TRACKER
+
+1. INTRODUCTION
+
+PennyWise is a personal expense tracking application developed using Python. It helps users record their daily expenses, organize spending into categories, calculate total expenses, and review their spending patterns.
+
+The program uses a simple menu-based interface that allows users to manage their expenses through the terminal. Expense records are stored in a CSV file so that users can access their saved information when they reopen the application.
+
+2. PROBLEM STATEMENT
+
+Many people find it difficult to keep track of their daily spending. Small purchases can accumulate over time, making it difficult to understand where money goes. Without proper records, people may struggle to monitor their expenses and manage their budgets.
+
+PennyWise addresses this problem by providing a simple way to record, organize, search, and review personal expenses.
+
+3. PROJECT OBJECTIVES
+
+The objectives of PennyWise are to:
+
+* Allow users to record daily expenses.
+* Organize expenses into categories.
+* Calculate total spending.
+* Display spending summaries by category.
+* Search expenses by date or category.
+* Allow users to delete expense records.
+* Save and retrieve expense records using CSV files.
+* Validate user input to reduce errors.
+
+4. PROGRAM FEATURES
+
+PennyWise includes the following features:
+
+* Add Expense: Records an expense description, amount, category, and date.
+* View Expenses: Displays all recorded expenses.
+* Spending Summary: Calculates total expenses and spending by category.
+* Search by Date: Finds expenses recorded on a particular date.
+* Search by Category: Displays expenses belonging to a selected category.
+* Delete Expense: Removes a selected expense.
+* Save Expenses: Stores expense records in a CSV file.
+* Load Expenses: Retrieves previously saved records.
+* Input Validation: Checks expense amounts, dates, descriptions, and categories.
+
+All displayed monetary amounts use Nigerian naira (₦).
+
+5. PYTHON CONCEPTS AND MODULES
+
+The project uses several Python programming concepts, including:
+
+* Functions: Separate tasks into reusable sections of code.
+* Lists: Store multiple expense records.
+* Dictionaries: Represent individual expenses and organize category information.
+* Loops: Process expense records and display the application menu.
+* Conditional statements: Handle menu choices and validate user input.
+* Exception handling: Handle invalid numerical input and missing CSV files.
+* File handling: Read and write expense records.
+* CSV processing: Store and retrieve structured expense information.
+
+The project uses the following Python modules:
+
+* csv: Handles reading and writing expense records.
+* datetime: Validates expense dates.
+* pytest: Runs automated tests.
+
+6. MAIN FUNCTIONS
+
+The program contains the following functions:
+
+* add_expense()
+* calculate_total_expenses()
+* calculate_category_totals()
+* categorize_expenses()
+* get_expenses_by_date()
+* get_expenses_by_category()
+* delete_expense()
+* save_expenses()
+* load_expenses()
+* validate_amount()
+* validate_date()
+* validate_expense()
+* display_expenses()
+* display_spending_summary()
+* main()
+
+Each function performs a specific task, making the program easier to understand, maintain, and test.
+
+7. TESTING
+
+The program was tested using pytest.
+
+The tests cover:
+
+* Adding expense records.
+* Calculating total expenses.
+* Calculating spending by category.
+* Grouping expenses into categories.
+* Searching by date and category.
+* Deleting expense records.
+* Saving and loading CSV files.
+* Handling missing files.
+* Validating amounts and dates.
+* Rejecting invalid expense details.
+* Preventing deletion with invalid indexes.
+* Preserving expense records across multiple sessions.
+
+All 15 automated tests passed during the final test run.
+
+The application was also run manually to verify that users could add, view, search, delete, save, and retrieve expenses through the menu.
+
+8. HOW TO RUN THE PROGRAM
+
+Requirements:
+
+* Python 3
+* pytest for running the automated tests
+
+To run the application, open the project folder in a terminal and enter:
+
+python main.py
+
+To run the automated tests, enter:
+
+pytest -v
+
+Expense records are saved in expenses.csv.
+
+9. CONCLUSION
+
+PennyWise demonstrates how Python can be used to develop a practical application for managing everyday expenses. The project applies functions, data structures, loops, conditional statements, exception handling, and file processing to solve a common problem.
+
+Developing the application also provided practical experience in organizing code into multiple files, testing individual functions, handling invalid input, and maintaining data between program sessions.
