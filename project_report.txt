@@ -54,7 +54,7 @@ The project uses several Python programming concepts, including:
 * File handling: Read and write expense records.
 * CSV processing: Store and retrieve structured expense information.
 
-The project uses the following Python modules:
+The project uses the following Python modules and testing framework:
 
 * csv: Handles reading and writing expense records.
 * datetime: Validates expense dates.
@@ -122,7 +122,31 @@ pytest -v
 
 Expense records are saved in expenses.csv.
 
-9. CONCLUSION
+
+9. PROJECT WORK LOG
+
+Date          Time Spent
+              (hours)    Description of Work
+----------    ---------- --------------------------------------------
+
+2026-12-06       1.0      Planned the project, identified its
+                          requirements and outlined its main features.
+
+2026-12-06       2.0      Wrote the expense management functions for
+                          adding, categorizing, calculating, searching
+                          and deleting expense records.
+
+2026-12-08       1.0      Developed the main application menu and
+                          implemented CSV file handling and input
+                          validation.
+
+2026-12-09       1.0      Wrote test functions, tested the application,
+                          debugged errors and prepared documentation.
+
+TOTAL            5.0
+
+
+10. CONCLUSION
 
 PennyWise demonstrates how Python can be used to develop a practical application for managing everyday expenses. The project applies functions, data structures, loops, conditional statements, exception handling, and file processing to solve a common problem.
 
