@@ -93,6 +93,15 @@ def load_expenses(filename="expenses.csv"):
     except FileNotFoundError:
         return []
 
+def main():
+    from main import main as run_application
+    run_application()
+
+
+if __name__ == "__main__":
+    main()
+
+    
 def validate_amount(amount):
     try:
         amount = float(amount)
